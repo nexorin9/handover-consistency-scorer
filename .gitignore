@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Node
+node_modules/
+
+# Rust/Cargo
+target/
+
+# Data and logs
+data/
+logs/
+output_test/
+*.log
+*.tmp
+*.temp
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage/
+htmlcov/
+
+# Build
+dist/
+build/
+*.pyc
+*.pyo
+
+# Project specific
+score.json
+.env
+
+# Misc
+.DS_Store
+*.swp
+*.swo

@@ -1,0 +1,31 @@
+# 护理交班一致性打分工具配置文件
+# 默认配置，覆盖值可通过 .env 或环境变量修改
+
+# 滑动窗口大小（分钟）：事件时间相差在此范围内视为匹配
+window_minutes: 30
+
+# 事件同义词扩展：开启后 "翻身" 与 "翻身护理" 视为同一事件
+enable_synonym_expansion: true
+
+# 评分权重
+scoring:
+  mentioned_and_executed: 10  # 提及且执行
+  mentioned_not_executed: 0  # 提及但未执行
+  not_mentioned_executed: 5  # 未提及但执行
+
+# LLM 解释生成（默认关闭，需要手动开启）
+llm:
+  enabled: false
+  api_url: "http://localhost:11434/v1/chat/completions"  # OpenAI compatible API
+  model: "qwen2.5"  # 默认模型
+  api_key: ""  # 如需要
+
+# 输出报告路径
+output:
+  report_dir: "./output"
+  report_format: "html"  # html, json, both
+
+# 日志配置
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  file: "./logs/app.log"

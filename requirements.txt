@@ -1,0 +1,31 @@
+# 护理交班一致性打分工具依赖
+
+# 音频处理（可选，Whisper 需要）
+# whisper @ https://github.com/openai/whisper
+# torch @ https://pytorch.org/
+
+# 音频格式转换
+ffmpeg-python>=0.2.0
+pydub>=0.25.1
+
+# CLI 美化
+rich>=13.7.0
+
+# 模板和 Web
+jinja2>=3.1.3
+
+# 数据处理
+pandas>=2.0.0
+
+# 数据验证
+pydantic>=2.0.0
+
+# 配置管理
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+
+# 日期处理
+python-dateutil>=2.8.2
+
+# 科学计算
+scipy>=1.11.0
